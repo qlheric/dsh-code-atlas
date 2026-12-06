@@ -1,5 +1,7 @@
 # dsh-code-atlas
 
+[![Test](https://github.com/qlheric/dsh-code-atlas/actions/workflows/test.yml/badge.svg)](https://github.com/qlheric/dsh-code-atlas/actions/workflows/test.yml)
+
 给 agent 一张能核对的仓库地图。
 
 tree-sitter 符号索引（走 WASM，不用装编译器）+ 按重要度排的仓库地图 + 每文件一行 F/R/A/S。
@@ -18,7 +20,7 @@ dsh plugin --profile <你的 profile> add github:qlheric/dsh-code-atlas
 
 ## 跑出来什么样
 
-拿本机一个真实工作区跑的：
+在一个真实多插件工作区上的实测输出：
 
 ```
 252 个文件 · 2723 个符号 · 0.82 秒     （tree-sitter 252 个文件，正则兜底 0 个）
